@@ -36,7 +36,7 @@
       }
 
       const loaderStart = performance.now();
-      const MIN_DISPLAY_MS = 1800;
+      const MIN_DISPLAY_MS = 600;
       let finished = false;
 
       async function completeLoader() {
@@ -48,7 +48,7 @@
           await new Promise(resolve => setTimeout(resolve, MIN_DISPLAY_MS - elapsed));
         }
 
-        if (prefersReducedMotion || !loaderCoin || !coin3d || !heroTarget) {
+        if (prefersReducedMotion || window.scrollY > 10 || !loaderCoin || !coin3d || !heroTarget) {
           document.body.classList.remove('loader-pending');
           loader.classList.add('is-fading');
           loader.style.pointerEvents = 'none';
@@ -70,7 +70,7 @@
         loader.style.pointerEvents = 'none';
 
         const easing = 'cubic-bezier(0.23, 1, 0.32, 1)';
-        const duration = 1500;
+        const duration = 700;
 
         coin3d.animate(
           [
@@ -91,17 +91,19 @@
         if (loaderBrand && headerBrand) {
           const brandFirst = loaderBrand.getBoundingClientRect();
           const brandLast = headerBrand.getBoundingClientRect();
-          const brandDx = (brandLast.left + brandLast.width / 2) - (brandFirst.left + brandFirst.width / 2);
-          const brandDy = (brandLast.top + brandLast.height / 2) - (brandFirst.top + brandFirst.height / 2);
-          const brandScale = brandLast.width / brandFirst.width;
+          if (brandFirst.width > 0 && brandLast.width > 0) {
+            const brandDx = (brandLast.left + brandLast.width / 2) - (brandFirst.left + brandFirst.width / 2);
+            const brandDy = (brandLast.top + brandLast.height / 2) - (brandFirst.top + brandFirst.height / 2);
+            const brandScale = brandLast.height / brandFirst.height;
 
-          loaderBrand.animate(
-            [
-              { transform: 'translate3d(0, 0, 0) scale(1)' },
-              { transform: `translate3d(${brandDx}px, ${brandDy}px, 0) scale(${brandScale})` }
-            ],
-            { duration, easing, fill: 'forwards' }
-          );
+            loaderBrand.animate(
+              [
+                { transform: 'translate3d(0, 0, 0) scale(1)', opacity: 1 },
+                { transform: `translate3d(${brandDx}px, ${brandDy}px, 0) scale(${brandScale})`, opacity: 0.9 }
+              ],
+              { duration, easing, fill: 'forwards' }
+            );
+          }
         }
 
         try {
@@ -118,7 +120,7 @@
         completeLoader();
       } else {
         window.addEventListener('load', completeLoader, { once: true });
-        setTimeout(completeLoader, 4500);
+        setTimeout(completeLoader, 2500);
       }
     }
 
@@ -250,10 +252,6 @@
       }, { passive: true });
     }
 
-    function bindMotionButtons() {
-      // Zachowane dla kompatybilności po usunięciu przycisków pauzy wideo
-    }
-
     /* ==========================================================================
        2. NAWIGACJA MOBILNA
        ========================================================================== */
@@ -263,6 +261,7 @@
     function closeMobileMenu() {
       if (mobileNavPanel && mobileNavPanel.classList.contains('open')) {
         mobileNavPanel.classList.remove('open');
+        mobileNavPanel.setAttribute('aria-hidden', 'true');
         if (mobileMenuBtn) {
           mobileMenuBtn.setAttribute('aria-expanded', 'false');
         }
@@ -270,10 +269,20 @@
     }
 
     if (mobileMenuBtn && mobileNavPanel) {
+      mobileNavPanel.setAttribute('aria-hidden', 'true');
+
       mobileMenuBtn.addEventListener('click', () => {
         const isOpen = mobileNavPanel.classList.contains('open');
         mobileNavPanel.classList.toggle('open');
+        mobileNavPanel.setAttribute('aria-hidden', isOpen ? 'true' : 'false');
         mobileMenuBtn.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+      });
+
+      // Zamknięcie po kliknięciu poza nagłówek
+      document.addEventListener('click', (e) => {
+        if (mobileNavPanel.classList.contains('open') && !e.target.closest('.site-header')) {
+          closeMobileMenu();
+        }
       });
 
       // Zamknięcie klawiszem Escape
@@ -335,8 +344,16 @@
     /* ==========================================================================
        3. LOGIKA DEDYKOWANA PODSTRONOM (Formularz kontaktowy, metody kontaktu itp.)
        ========================================================================== */
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
     function initPageSpecificFeatures() {
-      bindMotionButtons();
       initHeroCoinHover();
       updateScrollFrame();
 
@@ -453,8 +470,8 @@
             if (formFeedback) {
               formFeedback.className = 'form-feedback-box success';
               formFeedback.innerHTML = `
-                <strong>Dziękuję za wiadomość, ${nameVal}!</strong><br>
-                Twoje zapytanie dotyczące <em>${serviceVal}</em> zostało pomyślnie przyjęte.<br>
+                <strong>Dziękuję za wiadomość, ${escapeHtml(nameVal)}!</strong><br>
+                Twoje zapytanie dotyczące <em>${escapeHtml(serviceVal)}</em> zostało pomyślnie przyjęte.<br>
                 Skontaktuję się z Tobą telefonicznie lub mailowo pod wskazanym adresem/numerem, aby wspólnie ustalić i potwierdzić dogodny termin wizyty w studio w Lubinie.<br>
                 <span style="font-size: 13px; margin-top: 6px; display: inline-block; opacity: 0.85;">(Pamiętaj: termin wymaga osobistego potwierdzenia dostępności).</span>
               `;

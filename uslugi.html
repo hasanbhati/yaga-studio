@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usługi, cennik i pierwsza wizyta · Yaga Studio Lubin · Anna Dziubiak</title>
+  <meta name="description" content="Poznaj 5 autorskich masaży twarzy w Lubinie: Kobido, Korugi, Zoga Face, akupunktura twarzy i masaż transbukalny. Stała cena 230 zł za 90 minut oraz wskazówki przed pierwszą wizytą.">
+  <meta property="og:title" content="Usługi i cennik · Yaga Studio Lubin">
+  <meta property="og:description" content="Autorskie masaże twarzy w Lubinie: Kobido, Korugi, Zoga Face, akupunktura, masaż transbukalny. 90 minut uważnego czasu dla Ciebie.">
+  <meta property="og:image" content="assets/images/hero_forest_desktop.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- TŁO ANIMOWANE PRZY PRZEWIJANIU — Sekwencja klatek Yaga Studio -->
+  <div class="global-video-bg" aria-hidden="true">
+    <canvas id="bg-forest-canvas" class="bg-forest-canvas"></canvas>
+    <div class="global-video-overlay"></div>
+  </div>
+
+  <!-- NAGŁÓWEK GŁÓWNY -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-link" aria-label="Yaga Studio — Strona główna">
+        <img src="assets/images/logo_medallion.jpg" alt="Logo Yaga Studio" class="brand-logo-img">
+        <div class="brand-text">
+          <span class="brand-name">YAGA STUDIO</span>
+          <span class="brand-signature">Z natury do piękna</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a href="index.html" class="nav-link">Strona główna</a>
+        <a href="uslugi.html" class="nav-link active" aria-current="page">Usługi</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Otwórz menu nawigacji" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Panel mobilny -->
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <a href="index.html" class="mobile-nav-link">Strona główna</a>
+      <a href="uslugi.html" class="mobile-nav-link active" aria-current="page">Usługi</a>
+      <a href="index.html#formularz" class="btn-primary" style="margin-top: 12px; width: 100%;">Zapytaj o termin</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- WPROWADZENIE DO OFERTY I CENNIKA -->
+    <section class="surface-forest section-pad-top" style="padding-bottom: 64px;" aria-labelledby="offer-page-heading">
+      <div class="container text-center" style="max-width: 820px;">
+        <span class="section-tagline">Autorska pielęgnacja manualna</span>
+        <h1 id="offer-page-heading" class="section-title" style="font-size: clamp(42px, 5.6vw, 70px); line-height: 1.1; margin-bottom: 20px;">
+          Masaże twarzy, cennik i pierwsza wizyta
+        </h1>
+        <p class="section-intro-text" style="font-size: 18px; margin-bottom: 0;">
+          W Yaga Studio każde spotkanie trwa pełne <strong>90 minut</strong> i kosztuje <strong>230 zł</strong>. Stały czas i przejrzysta cena pozwalają skupić się wyłącznie na Twoim komforcie i potrzebach tkanek.
+        </p>
+      </div>
+    </section>
+
+    <!-- LISTA PIĘCIU MASAŻY (SZCZEGÓŁOWE KARTY) -->
+    <section id="techniki" class="surface-forest-dark section-pad" aria-label="Szczegółowy opis pięciu masaży">
+      <div class="container">
+        <div class="services-detailed-grid">
+
+          <!-- 1. KOBIDO -->
+          <article class="service-detail-card" id="kobido">
+            <div class="service-detail-visual">
+              <img src="assets/images/treatment_kobido.jpg" alt="Techniki liftingujące i drenaż podczas masażu Kobido" class="editorial-img" loading="lazy">
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-badge">90 minut · 230 zł</span>
+              <h2 class="service-detail-title">Kobido</h2>
+              <p class="service-detail-text">
+                Tradycyjny japoński rytuał liftingujący o wielowiekowej historii. Charakteryzuje się precyzyjną sekwencją ruchów: od powolnego, wyciszającego drenażu limfatycznego, przez głębokie rozluźnienie karku i czepca, aż po szybkie, rytmiczne techniki szczypania i oklepywania.
+              </p>
+              <ul class="service-detail-features">
+                <li>Stymulacja mikrokrążenia i dotlenienie skóry</li>
+                <li>Głębokie rozluźnienie napięć mimicznych i karku</li>
+                <li>Efekt świeżej, promiennej i wypoczętej cery</li>
+              </ul>
+              <a href="index.html?zabieg=kobido#formularz" class="btn-primary">Zapytaj o termin na Kobido</a>
+            </div>
+          </article>
+
+          <!-- 2. KORUGI -->
+          <article class="service-detail-card" id="korugi">
+            <div class="service-detail-visual">
+              <img src="assets/images/treatment_korugi.jpg" alt="Precyzyjna manualna praca na owalu twarzy metodą Korugi" class="editorial-img" loading="lazy">
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-badge">90 minut · 230 zł</span>
+              <h2 class="service-detail-title">Korugi</h2>
+              <p class="service-detail-text">
+                Mocna, azjatycka technika manualna skoncentrowana na głębszych warstwach tkanek twarzy oraz rejonie kości policzkowych i żuchwy. Precyzyjne uciski i techniki odprowadzające chłonkę skutecznie redukują zastoje, nadając rysom lekkość i wyrazisty kontur.
+              </p>
+              <ul class="service-detail-features">
+                <li>Intensywna praca z obrzękami i zastojami limfy</li>
+                <li>Podkreślenie naturalnej linii żuchwy i kości policzkowych</li>
+                <li>Uczucie uwolnienia ciężkości w dolnym piętrze twarzy</li>
+              </ul>
+              <a href="index.html?zabieg=korugi#formularz" class="btn-primary">Zapytaj o termin na Korugi</a>
+            </div>
+          </article>
+
+          <!-- 3. ZOGA FACE INTEGRATION -->
+          <article class="service-detail-card" id="zoga-face">
+            <div class="service-detail-visual">
+              <img src="assets/images/treatment_zoga.jpg" alt="Mięśniowo-powięziowa praca z tkankami twarzy Zoga Face Integration" class="editorial-img" loading="lazy">
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-badge">90 minut · 230 zł</span>
+              <h2 class="service-detail-title">Zoga Face Integration</h2>
+              <p class="service-detail-text">
+                Zaawansowana integracja mięśniowo-powięziowa, która traktuje twarz jako przedłużenie struktur całego ciała. Sesja obejmuje dokładną pracę z dekoltem, szyją, czepcem ścięgnistym oraz powięziami twarzy, przywracając tkankom fizjologiczną ruchomość i elastyczność.
+              </p>
+              <ul class="service-detail-features">
+                <li>Uwalnianie głębokich sklejeń i restrykcji powięziowych</li>
+                <li>Harmonizowanie asymetrii wywołanych nawykowymi napięciami</li>
+                <li>Przywrócenie swobodnego ślizgu tkanek i naturalnej symetrii</li>
+              </ul>
+              <a href="index.html?zabieg=zoga-face#formularz" class="btn-primary">Zapytaj o termin na Zoga Face</a>
+            </div>
+          </article>
+
+          <!-- 4. AKUPUNKTURA TWARZY -->
+          <article class="service-detail-card" id="akupunktura">
+            <div class="service-detail-visual">
+              <img src="assets/images/treatment_acupuncture.jpg" alt="Delikatna akupunktura twarzy z użyciem sterylnych mikroigieł" class="editorial-img" loading="lazy">
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-badge">90 minut · 230 zł</span>
+              <h2 class="service-detail-title">Akupunktura twarzy</h2>
+              <p class="service-detail-text">
+                Subtelna metoda inspirowana Tradycyjną Medycyną Wschodu. Wykorzystuje sterylne, jednorazowe igły o grubości włosa, wprowadzane w precyzyjnie wybrane punkty akupunkturowe twarzy. Zabieg połączony jest z relaksującym masażem manualnym, sprzyjając głębokiemu wyciszeniu układu nerwowego.
+              </p>
+              <ul class="service-detail-features">
+                <li>Cienkie, jednorazowe igły sterylne zapewniające pełne bezpieczeństwo</li>
+                <li>Głębokie uspokojenie i odciążenie układu nerwowego</li>
+                <li>Naturalna aktywacja witalności i odżywienia cery</li>
+              </ul>
+              <a href="index.html?zabieg=akupunktura#formularz" class="btn-primary">Zapytaj o termin na Akupunkturę</a>
+            </div>
+          </article>
+
+          <!-- 5. MASAŻ TRANSBUKALNY -->
+          <article class="service-detail-card" id="transbukalny">
+            <div class="service-detail-visual">
+              <img src="assets/images/treatment_transbuccal.jpg" alt="Masaż transbukalny wykonywany z wnętrza jamy ustnej" class="editorial-img" loading="lazy">
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-badge">90 minut · 230 zł</span>
+              <h2 class="service-detail-title">Masaż transbukalny</h2>
+              <p class="service-detail-text">
+                Wewnętrzna technika manualna prowadzona w rękawiczkach jednorazowych, połączona z zewnętrzną pracą na policzkach i żuchwie. Umożliwia bezpośredni dostęp do mięśni żwaczy i tkanek głębokich, przynosząc nieporównywalną ulgę przy nawykowym zaciskaniu zębów i stresie.
+              </p>
+              <ul class="service-detail-features">
+                <li>Bezpośrednia praca z mięśniami żwaczami i policzkowymi</li>
+                <li>Odczuwalne rozluźnienie napięcia w obrębie stawów skroniowo-żuchwowych</li>
+                <li>Przywrócenie miękkości i swobody mimiki dolnej części twarzy</li>
+              </ul>
+              <a href="index.html?zabieg=transbukalny#formularz" class="btn-primary">Zapytaj o termin na Masaż transbukalny</a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- POMOC W WYBORZE MASAŻU -->
+        <div class="selection-help-box">
+          <h3 class="selection-help-title">Nie wiesz, który masaż wybrać?</h3>
+          <p class="selection-help-lead">
+            To zupełnie naturalne — każda z technik działa nieco inaczej, a Twoje potrzeby mogą zmieniać się z tygodnia na tydzień. Podczas pierwszej wizyty chętnie wysłucham Twoich oczekiwań i wspólnie dobierzemy masaż najlepszy na dany dzień.
+          </p>
+          <a href="index.html?zabieg=pomoc#formularz" class="btn-primary">Zapytaj o termin lub poproś o pomoc w wyborze</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PIERWSZA WIZYTA — CZEGO SIĘ SPODZIEWAĆ I JAK SIĘ PRZYGOTOWAĆ -->
+    <section id="pierwsza-wizyta" class="surface-forest section-pad" aria-labelledby="stages-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tagline">Twoja pierwsza wizyta</span>
+          <h2 id="stages-heading" class="section-title">Co obejmuje 90 minut w Yaga Studio?</h2>
+          <p class="section-intro-text" style="max-width: 60ch; margin: 0 auto;">
+            Nie odliczamy czasu na przygotowanie w pośpiechu. Każdy etap ma swoje miejsce w harmonijnym rytmie spotkania.
+          </p>
+        </div>
+
+        <div class="visit-steps-grid">
+          <div class="visit-step-card">
+            <h3 class="visit-step-title">Krótka rozmowa</h3>
+            <p class="visit-step-desc">
+              Siadamy na chwilę, by porozmawiać o Twoich oczekiwaniach, obecnym samopoczuciu oraz wykluczyć przeciwwskazania. Dobieramy technikę odpowiednią na ten dzień.
+            </p>
+          </div>
+
+          <div class="visit-step-card">
+            <h3 class="visit-step-title">Ułożenie i wyciszenie</h3>
+            <p class="visit-step-desc">
+              Kładziesz się na wygodnym stole zabiegowym pod miękkim nakryciem. Ciepłe światło i cisza pozwalają ciału zwolnić oddech jeszcze przed pierwszym dotykiem.
+            </p>
+          </div>
+
+          <div class="visit-step-card">
+            <h3 class="visit-step-title">Głęboka praca manualna</h3>
+            <p class="visit-step-desc">
+              Masaż obejmuje dekolt, szyję, kark, czepiec oraz twarz. Technika prowadzona jest w skupieniu, z uważnym reagowaniem na napięcia w Twoich tkankach.
+            </p>
+          </div>
+
+          <div class="visit-step-card">
+            <h3 class="visit-step-title">Spokojny powrót</h3>
+            <p class="visit-step-desc">
+              Po zakończeniu masażu masz czas na spokojne dojście do siebie, napicie się wody i łagodne przejście do dalszej części dnia, bez pośpiechu.
+            </p>
+          </div>
+        </div>
+
+        <!-- PRZYGOTOWANIE DO WIZYTY -->
+        <div class="two-col-grid" style="margin-top: 64px; align-items: center;">
+          <div class="editorial-img-wrap">
+            <img src="assets/images/attentive_touch.jpg" alt="Uważny dotyk i spokój podczas masażu twarzy" class="editorial-img" loading="lazy">
+            <p class="editorial-caption">Uważny dotyk i spokój podczas masażu w Yaga Studio</p>
+          </div>
+
+          <div>
+            <h3 class="section-title" style="font-size: 28px;">Jak przygotować się do wizyty?</h3>
+            <p style="font-size: 16px; line-height: 1.65; color: #DDE5DB; margin-bottom: 16px; max-width: 58ch;">
+              • <strong>Makijaż:</strong> Nie musisz zmywać makijażu przed wyjściem z domu. Na początku zabiegu wykonuję delikatne, odświeżające oczyszczenie skóry twarzy.
+            </p>
+            <p style="font-size: 16px; line-height: 1.65; color: #DDE5DB; margin-bottom: 16px; max-width: 58ch;">
+              • <strong>Strój:</strong> Załóż wygodne, luźne ubranie, które nie krępuje szyi ani ramion. Do masażu dekoltu i karku otrzymasz miękki ręcznik zabiegowy.
+            </p>
+            <p style="font-size: 16px; line-height: 1.65; color: #DDE5DB; margin-bottom: 24px; max-width: 58ch;">
+              • <strong>Posiłek:</strong> Zalecam lekki posiłek na około godzinę przed wizytą, aby leżenie na plecach było w pełni komfortowe.
+            </p>
+            <a href="index.html#formularz" class="btn-primary">Zapytaj o termin pierwszej wizyty</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NAJCZĘŚCIEJ ZADAWANE PYTANIA (FAQ) -->
+    <section id="faq" class="surface-forest-dark section-pad" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="faq-two-col">
+          <div>
+            <span class="section-tagline">Praktyczne wskazówki</span>
+            <h2 id="faq-heading" class="section-title" style="margin-bottom: 16px;">
+              Często zadawane pytania
+            </h2>
+            <p style="font-size: 16px; line-height: 1.65; color: #DDE5DB; margin-bottom: 24px; max-width: 48ch;">
+              Poznaj odpowiedzi na najczęstsze pytania dotyczące odczuć podczas zabiegu, przeciwwskazań, częstotliwości sesji i organizacji wizyt w Lubinie.
+            </p>
+            <a href="index.html#formularz" class="btn-primary">Zapytaj Annę o termin</a>
+          </div>
+
+          <div>
+            <div class="faq-accordion-list" data-ui>
+              <!-- Pytanie 1 -->
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>Czy masaż twarzy lub akupunktura są bolesne?</span>
+                  <span class="faq-toggle" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  Masaże w Yaga Studio są odczuwalne, ale głęboko relaksujące. W bardziej intensywnych technikach (np. Korugi czy masaż transbukalny) możesz poczuć wyraźniejszy nacisk na spięte mięśnie żwacze, jednak siła pracy jest zawsze na bieżąco dostosowywana do Twojej wrażliwości. W akupunkturze stosuję ultracienkie igły jednorazowe, których aplikacja jest niemal nieodczuwalna.
+                </div>
+              </details>
+
+              <!-- Pytanie 2 -->
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>Czy mężczyźni również mogą skorzystać z masażu?</span>
+                  <span class="faq-toggle" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  Tak, serdecznie zapraszam zarówno kobiety, jak i mężczyzn. Napięcia w obrębie stawów skroniowo-żuchwowych, karku i czepca ścięgnistego to powszechne zjawisko u osób pracujących w stresie lub przed komputerem, bez względu na płeć.
+                </div>
+              </details>
+
+              <!-- Pytanie 3 -->
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>Jak często warto powtarzać sesje masażu?</span>
+                  <span class="faq-toggle" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  Już jedno 90-minutowe spotkanie przynosi natychmiastowe rozluźnienie, odciążenie rysów i promienny wygląd cery. Dla utrwalenia efektu pracy powięziowej rekomenduję serię 3–5 spotkań co 2–3 tygodnie, a następnie wizyty podtrzymujące raz w miesiącu.
+                </div>
+              </details>
+
+              <!-- Pytanie 4 -->
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>Jakie są główne przeciwwskazania do zabiegu?</span>
+                  <span class="faq-toggle" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  Główne przeciwwskazania to: ostre stany zapalne skóry, aktywne infekcje wirusowe i bakteryjne (w tym opryszczka), stany podgorączkowe, ekstrakcja zęba w ostatnich dniach oraz świeże zabiegi medycyny estetycznej (botoks min. 2–3 tygodnie odstępu, kwas hialuronowy/nici min. 4–6 tygodni). W razie jakichkolwiek wątpliwości omówimy to przed spotkaniem.
+                </div>
+              </details>
+
+              <!-- Pytanie 5 -->
+              <details class="faq-item">
+                <summary class="faq-question">
+                  <span>Jak wygląda rezerwacja, płatność i ewentualne odwołanie?</span>
+                  <span class="faq-toggle" aria-hidden="true">+</span>
+                </summary>
+                <div class="faq-answer">
+                  Wizytę umawiamy poprzez formularz „Zapytaj o termin”. Skontaktuję się z Tobą telefonicznie lub mailowo, by potwierdzić dzień i godzinę. Płatność za sesję (230 zł) odbywa się na miejscu po zabiegu. Jeśli z przyczyn losowych nie możesz dotrzeć, uprzejmie proszę o wiadomość minimum 24 godziny wcześniej.
+                </div>
+              </details>
+            </div>
+
+            <div class="staging-notice" style="margin-top: 32px;">
+              <strong>Nota organizacyjna:</strong> Dokładne zasady dotyczące preferowanych form płatności oraz ewentualnych zadatków zostaną ostatecznie zweryfikowane z Anną Dziubiak przed oficjalnym uruchomieniem bezpośredniego kalendarza rezerwacji.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STOPKA -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-link">
+            <img src="assets/images/logo_medallion.jpg" alt="Yaga Studio" class="brand-logo-img">
+            <div class="brand-text">
+              <span class="brand-name">YAGA STUDIO</span>
+              <span class="brand-signature">Z natury do piękna</span>
+            </div>
+          </a>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Nawigacja</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html" class="footer-nav-link">Strona główna</a></li>
+            <li><a href="index.html#o-mnie" class="footer-nav-link">O mnie</a></li>
+            <li><a href="index.html#studio" class="footer-nav-link">Studio w Lubinie</a></li>
+            <li><a href="uslugi.html" class="footer-nav-link">Usługi i cennik</a></li>
+            <li><a href="#pierwsza-wizyta" class="footer-nav-link">Pierwsza wizyta i FAQ</a></li>
+            <li><a href="index.html#formularz" class="footer-nav-link">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Kontakt i lokalizacja</h4>
+          <p style="color: var(--color-sage); font-size: 14px; line-height: 1.7;">
+            Lubin, Dolny Śląsk<br>
+            kontakt@yagastudio.pl<br>
+            Poniedziałek – Sobota (po wcześniejszej rezerwacji)
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom-row">
+        <span>&copy; 2026 Yaga Studio · Anna Dziubiak. Wszelkie prawa zastrzeżone.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

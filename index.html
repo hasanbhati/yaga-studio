@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yaga Studio · Autorski Masaż Twarzy w Lubinie · Anna Dziubiak</title>
+  <meta name="description" content="Kameralne autorskie studio masażu twarzy Anny Dziubiak w Lubinie. Poznaj mnie, przestrzeń gabinetu i zapytaj o termin wizyty. 90 minut uważnej troski.">
+  <meta name="keywords" content="masaż twarzy Lubin, Kobido Lubin, Korugi Lubin, Zoga Face Lubin, akupunktura twarzy, masaż transbukalny, Anna Dziubiak, Yaga Studio Lubin">
+  <meta property="og:title" content="Yaga Studio · Autorski Masaż Twarzy w Lubinie">
+  <meta property="og:description" content="Tu możesz odetchnąć. Uważna troska, naturalny lifting i wyciszenie w kameralnym studio Anny Dziubiak w Lubinie.">
+  <meta property="og:image" content="assets/images/hero_forest_desktop.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans (pełne wsparcie polskich znaków) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="loader-pending">
+
+  <!-- EKRAN ŁADOWANIA (Logo Yaga Studio jako obracająca się moneta z metalicznym blaskiem) -->
+  <div id="page-loader" class="page-loader" aria-hidden="true">
+    <div class="page-loader-backdrop"></div>
+    <div class="loader-stage">
+      <div id="loader-coin" class="loader-coin">
+        <div class="coin-3d" id="loader-coin-3d">
+          <div class="coin-face coin-face--front">
+            <img src="assets/images/logo_medallion.jpg" alt="" class="coin-img">
+            <span class="coin-sheen"></span>
+          </div>
+          <div class="coin-face coin-face--back">
+            <img src="assets/images/logo_medallion.jpg" alt="" class="coin-img coin-img--back">
+            <span class="coin-sheen"></span>
+          </div>
+        </div>
+      </div>
+      <div id="loader-brand-text" class="loader-brand-text">
+        <span class="brand-name">YAGA STUDIO</span>
+        <span class="brand-signature">Z natury do piękna</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TŁO ANIMOWANE PRZY PRZEWIJANIU — Sekwencja klatek Yaga Studio -->
+  <div class="global-video-bg" aria-hidden="true">
+    <canvas id="bg-forest-canvas" class="bg-forest-canvas"></canvas>
+    <div class="global-video-overlay"></div>
+  </div>
+
+  <!-- NAGŁÓWEK GŁÓWNY -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-link" aria-label="Yaga Studio — Strona główna">
+        <img src="assets/images/logo_medallion.jpg" alt="Logo Yaga Studio" class="brand-logo-img">
+        <div class="brand-text">
+          <span class="brand-name">YAGA STUDIO</span>
+          <span class="brand-signature">Z natury do piękna</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Nawigacja główna">
+        <a href="index.html" class="nav-link active" aria-current="page">Strona główna</a>
+        <a href="uslugi.html" class="nav-link">Usługi</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Otwórz menu nawigacji" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Panel nawigacji mobilnej -->
+    <div class="mobile-nav-panel" id="mobile-nav-panel">
+      <a href="index.html" class="mobile-nav-link active" aria-current="page">Strona główna</a>
+      <a href="uslugi.html" class="mobile-nav-link">Usługi</a>
+      <a href="#formularz" class="btn-primary" style="margin-top: 12px; width: 100%;">Zapytaj o termin</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO — Dedykowana kompozycja leśna z Anną i sceną masażu -->
+    <section class="forest-hero" aria-label="Tu możesz odetchnąć — wprowadzenie">
+      <div class="container hero-content-container">
+        <div class="hero-layout">
+          <div class="hero-text-block">
+            <!-- taste-skill-ignore -->
+            <span class="hero-tag">MASAŻ TWARZY · LUBIN</span>
+            <h1 class="hero-title">Tu możesz odetchnąć.</h1>
+            <p class="hero-lead">
+              Autorskie studio Anny Dziubiak. Masaż twarzy i uważna troska, w rytmie Twoich potrzeb.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#formularz" class="btn-primary">Zapytaj o termin</a>
+              <a href="uslugi.html" class="btn-secondary">Poznaj usługi i cennik</a>
+            </div>
+          </div>
+
+          <div class="hero-logo-slot">
+            <div id="hero-logo-target" class="hero-coin-target" aria-hidden="true">
+              <div class="coin-3d coin-3d--resting">
+                <div class="coin-face coin-face--front">
+                  <img src="assets/images/logo_medallion.jpg" alt="Yaga Studio — Z natury do piękna" class="coin-img">
+                  <span class="coin-sheen coin-sheen--idle"></span>
+                </div>
+                <div class="coin-face coin-face--back">
+                  <img src="assets/images/logo_medallion.jpg" alt="" class="coin-img coin-img--back">
+                  <span class="coin-sheen coin-sheen--idle"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O MNIE — ANNA DZIUBIAK -->
+    <section id="o-mnie" class="surface-forest section-pad" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="two-col-grid" style="align-items: center; gap: clamp(32px, 6vw, 72px);">
+          <div class="editorial-img-wrap">
+            <img src="assets/images/anna_dziubiak.jpg" alt="Anna Dziubiak podczas pracy w studio masażu twarzy w Lubinie" class="editorial-img" loading="lazy">
+            <p class="editorial-caption">Anna Dziubiak w trakcie sesji w lubińskim studio</p>
+          </div>
+
+          <div>
+            <span class="section-tagline">O mnie</span>
+            <h2 id="about-heading" class="section-title">Nazywam się Anna Dziubiak.</h2>
+            <p class="section-intro-text" style="margin-bottom: 18px; max-width: 58ch;">
+              W moim studio w Lubinie łączę precyzyjną wiedzę o strukturach powięziowych i mięśniach twarzy z głębokim szacunkiem dla Twojego samopoczucia i naturalnego rytmu.
+            </p>
+            <p class="section-intro-text" style="color: #DDE5DB; font-size: 16px; line-height: 1.65; margin-bottom: 18px; max-width: 58ch;">
+              Wierzę, że masaż twarzy to coś znacznie więcej niż zabieg pielęgnacyjny — to uważne spotkanie z samym sobą, powrót do naturalnego oddechu i rozluźnienie głęboko skumulowanych napięć. Prawdziwy blask nie wymaga pośpiechu ani agresywnych metod.
+            </p>
+            <p class="section-intro-text" style="color: var(--color-sage-light); font-size: 16px; line-height: 1.65; margin-bottom: 28px; max-width: 58ch;">
+              Pracuję w oparciu o certyfikowane szkolenia z zakresu japońskich rytuałów liftingujących, integracji mięśniowo-powięziowej, estetycznej akupunktury twarzy i masażu transbukalnego. Każda sesja trwa pełne 90 minut, bez pośpiechu i bez schematów.
+            </p>
+            <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+              <a href="uslugi.html" class="btn-primary">Poznaj techniki masażu</a>
+              <a href="#formularz" class="btn-secondary">Zapytaj o termin</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- HISTORIA I FILOZOFIA W TRZECH ODSŁONACH -->
+        <div class="three-col-grid" style="margin-top: 64px;">
+          <div class="story-card">
+            <h3 style="font-family: var(--font-serif); font-size: 24px; color: var(--color-ivory); margin-bottom: 14px;">Uważność na człowieka</h3>
+            <p style="font-size: 16px; line-height: 1.65; color: #DDE5DB;">
+              Przez lata pracy nauczyłam się uważnego słuchania. Wiem, jak wiele codziennego stresu nosimy w ciele — w spiętych barkach, zaciśniętych zębach i zmęczonym spojrzeniu.
+            </p>
+          </div>
+
+          <div class="story-card">
+            <h3 style="font-family: var(--font-serif); font-size: 24px; color: var(--color-ivory); margin-bottom: 14px;">Anatomia i powięź</h3>
+            <p style="font-size: 16px; line-height: 1.65; color: #DDE5DB;">
+              Twarz to integralna część układu powięziowego. Holistyczna praca z dekoltem, karkiem, czepcem i mięśniami żwaczami przynosi trwałe rozluźnienie i naturalny lifting.
+            </p>
+          </div>
+
+          <div class="story-card">
+            <h3 style="font-family: var(--font-serif); font-size: 24px; color: var(--color-ivory); margin-bottom: 14px;">Bezpieczeństwo i higiena</h3>
+            <p style="font-size: 16px; line-height: 1.65; color: #DDE5DB;">
+              Nie obiecuję zmian wbrew Twojej anatomii. Używam wyłącznie sterylnych, jednorazowych materiałów najwyższej jakości, gwarantując pełen komfort i zaufanie.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KAMERALNE STUDIO W LUBINIE -->
+    <section id="studio" class="surface-forest-dark section-pad" aria-labelledby="studio-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tagline">Z natury do piękna</span>
+          <h2 id="studio-heading" class="section-title">Kameralna przestrzeń w Lubinie</h2>
+          <p class="section-intro-text" style="max-width: 64ch; margin: 0 auto;">
+            W Yaga Studio nie ma zapachu chemii ani chłodnego, medycznego klimatu. Jest miękkie, ciepłe światło, naturalny len, kojąca cisza i przerwy między wizytami na spokojne przygotowanie gabinetu. To Twoje półtorej godziny pełnej prywatności.
+          </p>
+        </div>
+
+        <div class="studio-gallery-grid">
+          <div class="gallery-item">
+            <img src="assets/images/studio_room.jpg" alt="Rzeczywisty widok gabinetu Yaga Studio w Lubinie z łóżkiem zabiegowym i oknem dachowym" loading="lazy">
+            <div class="gallery-caption">Gabinet Yaga Studio w Lubinie — ciepłe światło i cisza</div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/images/treatment_wide.jpg" alt="Masaż głowy i karku w Yaga Studio" loading="lazy">
+            <div class="gallery-caption">Rozluźnienie czepca ścięgnistego i karku</div>
+          </div>
+          <div class="gallery-item">
+            <img src="assets/images/attentive_touch.jpg" alt="Uważny dotyk i spokój podczas masażu twarzy" loading="lazy">
+            <div class="gallery-caption">Uważny dotyk w rytmie Twojego oddechu</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 40px; text-align: center;">
+          <a href="uslugi.html" class="btn-secondary">Zobacz wszystkie masaże, cennik i przebieg pierwszej wizyty</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT I FORMULARZ ZAPYTANIA O TERMIN -->
+    <section id="kontakt" class="surface-forest section-pad" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tagline">Porozmawiajmy</span>
+          <h2 id="contact-heading" class="section-title">Kontakt i zapytanie o termin</h2>
+          <p class="section-intro-text" style="max-width: 62ch; margin: 0 auto;">
+            Prześlij zapytanie przez poniższy formularz, a skontaktuję się z Tobą osobiście, aby wspólnie ustalić dogodny termin spotkania w Lubinie.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- KOLUMNA 1: INFORMACJE O STUDIO W LUBINIE -->
+          <div class="contact-info-card" id="studio-info">
+            <h3 class="contact-info-title">Studio w Lubinie</h3>
+            <p style="font-size: 16px; line-height: 1.65; color: var(--color-sage-light); margin-bottom: 24px; max-width: 54ch;">
+              Wizyty odbywają się wyłącznie po wcześniejszej rezerwacji, co gwarantuje pełną prywatność i spokój podczas sesji.
+            </p>
+
+            <ul class="contact-info-list">
+              <li class="contact-info-item">
+                <span class="contact-info-icon-badge" aria-hidden="true">ADR</span>
+                <div>
+                  <span class="contact-info-label">Lokalizacja</span>
+                  <span class="contact-info-value">Lubin, Dolny Śląsk</span>
+                  <p style="font-size: 15px; color: var(--color-sage-light); margin-top: 4px; line-height: 1.5; max-width: 50ch;">
+                    Dokładny adres gabinetu w Lubinie oraz wskazówki dojazdu przekazywane są podczas potwierdzenia terminu.
+                  </p>
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <span class="contact-info-icon-badge" aria-hidden="true">EML</span>
+                <div>
+                  <span class="contact-info-label">Adres e-mail</span>
+                  <span class="contact-info-value">kontakt@yagastudio.pl</span>
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <span class="contact-info-icon-badge" aria-hidden="true">CEN</span>
+                <div>
+                  <span class="contact-info-label">Czas trwania i cennik</span>
+                  <span class="contact-info-value">90 minut · 230 zł (każdy masaż)</span>
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <span class="contact-info-icon-badge" aria-hidden="true">GOD</span>
+                <div>
+                  <span class="contact-info-label">Godziny przyjęć</span>
+                  <span class="contact-info-value">Poniedziałek – Sobota</span>
+                  <p style="font-size: 15px; color: var(--color-sage-light); margin-top: 4px; line-height: 1.5;">
+                    Godziny sesji ustalane elastycznie według Twoich możliwości.
+                  </p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="staging-notice" style="margin-top: 32px;">
+              <strong>Ważna informacja:</strong> Wysłanie zapytania nie jest jednoznaczne z natychmiastowym zarezerwowaniem godziny. Anna osobiście weryfikuje grafik i kontaktuje się z Tobą w celu potwierdzenia rezerwacji.
+            </div>
+          </div>
+
+          <!-- KOLUMNA 2: FORMULARZ ZAPYTANIA O TERMIN -->
+          <div class="enquiry-form-card" id="formularz">
+            <h3 id="form-heading" style="font-family: var(--font-serif); font-size: 32px; color: var(--color-ivory); margin-bottom: 8px;">
+              Zapytaj o dogodny termin
+            </h3>
+            <p style="font-size: 16px; color: #DDE5DB; margin-bottom: 28px; line-height: 1.6; max-width: 58ch;">
+              Wybierz masaż, wskaż preferowaną formę kontaktu oraz dogodną porę. Odpowiem najszybciej, jak to możliwe.
+            </p>
+
+            <form id="enquiry-form" aria-labelledby="form-heading" novalidate>
+              <!-- Imię i nazwisko -->
+              <div class="form-group">
+                <label for="contact-name" class="form-label">
+                  Twoje imię i nazwisko <span aria-hidden="true" style="color: #E27B70;">*</span>
+                </label>
+                <input type="text" id="contact-name" name="name" class="form-input" placeholder="np. Anna Nowak" required autocomplete="name" enterkeyhint="next">
+              </div>
+
+              <!-- Wybór preferowanego kanału kontaktu -->
+              <fieldset class="form-fieldset">
+                <legend class="form-label">Preferowana forma kontaktu <span aria-hidden="true" style="color: #E27B70;">*</span></legend>
+                <div class="contact-method-options">
+                  <label class="contact-method-label">
+                    <input type="radio" name="contact-method" value="phone" checked>
+                    <span>Telefon (oddzwonienie)</span>
+                  </label>
+                  <label class="contact-method-label">
+                    <input type="radio" name="contact-method" value="email">
+                    <span>E-mail</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- Pole telefonu -->
+              <div class="form-group" id="phone-group">
+                <label for="contact-phone" class="form-label">
+                  Numer telefonu <span aria-hidden="true" style="color: #E27B70;">*</span>
+                </label>
+                <input type="tel" id="contact-phone" name="phone" class="form-input" placeholder="np. 600 000 000" required autocomplete="tel" inputmode="tel" enterkeyhint="next">
+              </div>
+
+              <!-- Pole e-mail (ukrywane zależnie od wyboru) -->
+              <div class="form-group" id="email-group" style="display: none;">
+                <label for="contact-email" class="form-label">
+                  Adres e-mail <span aria-hidden="true" style="color: #E27B70;">*</span>
+                </label>
+                <input type="email" id="contact-email" name="email" class="form-input" placeholder="np. twoj.email@domena.pl" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next">
+              </div>
+
+              <!-- Wybór usługi (z automatyczną preselekcją parametrem URL ?zabieg=) -->
+              <div class="form-group">
+                <label for="contact-service" class="form-label">
+                  Wybór masażu (90 min · 230 zł) <span aria-hidden="true" style="color: #E27B70;">*</span>
+                </label>
+                <select id="contact-service" name="service" class="form-select">
+                  <option value="kobido">Kobido (90 min · 230 zł)</option>
+                  <option value="korugi">Korugi (90 min · 230 zł)</option>
+                  <option value="zoga-face">Zoga Face Integration (90 min · 230 zł)</option>
+                  <option value="akupunktura">Akupunktura twarzy (90 min · 230 zł)</option>
+                  <option value="transbukalny">Masaż transbukalny (90 min · 230 zł)</option>
+                  <option value="pomoc">Nie wiem — proszę o pomoc w wyborze</option>
+                </select>
+              </div>
+
+              <!-- Preferowany dzień lub pora -->
+              <div class="form-group">
+                <label for="contact-timing" class="form-label">
+                  Preferowany dzień lub pora dnia <span class="form-label-desc">(opcjonalnie)</span>
+                </label>
+                <input type="text" id="contact-timing" name="timing" class="form-input" placeholder="np. popołudnia w tygodniu, soboty przed południem" enterkeyhint="next">
+              </div>
+
+              <!-- Krótka wiadomość -->
+              <div class="form-group">
+                <label for="contact-message" class="form-label">
+                  Krótka wiadomość lub dodatkowe pytania <span class="form-label-desc">(opcjonalnie)</span>
+                </label>
+                <textarea id="contact-message" name="message" class="form-textarea" placeholder="Napisz, jeśli masz dodatkowe pytania przed wizytą..."></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary" style="width: 100%; min-height: 52px; font-size: 16px;">
+                Zapytaj o termin
+              </button>
+            </form>
+
+            <div id="form-feedback" class="form-feedback-box" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STOPKA -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-link">
+            <img src="assets/images/logo_medallion.jpg" alt="Yaga Studio" class="brand-logo-img">
+            <div class="brand-text">
+              <span class="brand-name">YAGA STUDIO</span>
+              <span class="brand-signature">Z natury do piękna</span>
+            </div>
+          </a>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Nawigacja</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html" class="footer-nav-link">Strona główna</a></li>
+            <li><a href="#o-mnie" class="footer-nav-link">O mnie</a></li>
+            <li><a href="#studio" class="footer-nav-link">Studio w Lubinie</a></li>
+            <li><a href="uslugi.html" class="footer-nav-link">Usługi i cennik</a></li>
+            <li><a href="uslugi.html#pierwsza-wizyta" class="footer-nav-link">Pierwsza wizyta i FAQ</a></li>
+            <li><a href="#formularz" class="footer-nav-link">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Kontakt i lokalizacja</h4>
+          <p style="color: var(--color-sage); font-size: 14px; line-height: 1.7;">
+            Lubin, Dolny Śląsk<br>
+            kontakt@yagastudio.pl<br>
+            Poniedziałek – Sobota (po wcześniejszej rezerwacji)
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom-row">
+        <span>&copy; 2026 Yaga Studio · Anna Dziubiak. Wszelkie prawa zastrzeżone.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

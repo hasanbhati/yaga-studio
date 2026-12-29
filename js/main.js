@@ -367,7 +367,6 @@
           'kobido': 'kobido',
           'korugi': 'korugi',
           'zoga-face': 'zoga-face',
-          'akupunktura': 'akupunktura',
           'transbukalny': 'transbukalny',
           'pomoc': 'pomoc'
         };

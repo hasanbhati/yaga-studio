@@ -1,6 +1,6 @@
 /* ==========================================================================
    YAGA STUDIO — Autorskie Studio Masażu Twarzy i Uważnej Troski
-   Anna Dziubiak · Lubin
+   Anna Dziubak · Lubin
    ========================================================================== */
 
 :root {
@@ -19,11 +19,15 @@
   --color-sage-light: #DCE2D6;
   --color-rose: #C5AAA7;
   --color-rose-light: #E8DCDA;
+  --logo-frame: rgba(241, 175, 167, 0.28);
   --color-brass: #C7A36D;
   --color-brass-hover: #D9B57F;
   --color-brass-light: #E3C695;
+  /* Gradient pobrany z oryginalnego logo */
+  --gradient-logo: linear-gradient(90deg, #E9C6C5 0%, #F1AFA7 45%, #FE8471 100%);
 
   /* Typografia */
+  --font-logo: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 
@@ -201,6 +205,7 @@ button {
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
+  border: 1px solid var(--logo-frame);
 }
 
 @media (min-width: 640px) {
@@ -215,32 +220,67 @@ button {
   flex-direction: column;
 }
 
+/* Krój i gradient z oryginalnego logo */
+.brand-name,
+.brand-signature,
+.hero-title,
+.page-hero-title {
+  color: #F1AFA7;
+  background: var(--gradient-logo);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  width: fit-content; /* gradient ma sięgać końca tekstu, nie kontenera */
+}
+
+/* Bez tego gradient znika w trybie wysokiego kontrastu */
+@media (forced-colors: active) {
+  .brand-name,
+  .brand-signature,
+  .hero-title,
+  .page-hero-title {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+  }
+}
+
 .brand-name {
-  font-family: var(--font-serif);
+  font-family: 'Cinzel', Georgia, serif;
   font-size: 18px;
-  letter-spacing: 0.11em;
-  font-weight: 600;
-  color: var(--color-ivory);
+  font-weight: 400;
+  text-transform: uppercase;
+  white-space: nowrap;
   line-height: 1.1;
 }
 
-.brand-signature {
-  font-size: 12px;
-  letter-spacing: 0.10em;
+/* Cinzel Decorative: wielka litera = wersja ozdobna, mała = zwykły kapitalik.
+   Jak w logo, ozdobne są tylko pierwsze Y i ostatnie A. */
+.brand-name-main {
+  font-family: var(--font-logo);
+  font-weight: 700;
+  text-transform: none;
+}
+
+.brand-swash {
   text-transform: uppercase;
-  color: var(--color-rose);
-  line-height: 1.2;
+}
+
+.brand-signature {
+  font-family: 'Crimson Pro', Georgia, serif;
+  font-style: italic;
+  font-size: 16px;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  line-height: 1.25;
   margin-top: 2px;
 }
 
 @media (min-width: 640px) {
   .brand-name {
-    font-size: 20px;
-    letter-spacing: 0.12em;
+    font-size: 21px;
   }
   .brand-signature {
-    font-size: 13px;
-    letter-spacing: 0.14em;
+    font-size: 18px;
   }
 }
 
@@ -605,12 +645,11 @@ button {
 }
 
 .loader-brand-text .brand-name {
-  font-size: clamp(20px, 2.8vw, 30px);
-  letter-spacing: 0.14em;
+  font-size: clamp(22px, 2.8vw, 32px);
 }
 
 .loader-brand-text .brand-signature {
-  font-size: clamp(12px, 1.5vw, 17px);
+  font-size: clamp(18px, 2.3vw, 26px);
 }
 
 .loader-coin,
@@ -668,12 +707,8 @@ body.loader-pending .site-header .brand-text {
   border-radius: 50%;
   overflow: hidden;
   backface-visibility: hidden;
-  border: 2px solid rgba(227, 198, 149, 0.65);
-  box-shadow:
-    0 0 0 1px rgba(199, 163, 109, 0.35),
-    0 18px 48px rgba(0, 0, 0, 0.45),
-    0 0 36px rgba(199, 163, 109, 0.18),
-    inset 0 0 22px rgba(227, 198, 149, 0.25);
+  border: 1px solid var(--logo-frame);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
 }
 
 .coin-face--back {
@@ -760,13 +795,12 @@ body.loader-pending .site-header .brand-text {
 }
 
 .hero-title {
-  font-family: var(--font-serif);
+  font-family: var(--font-logo);
   font-size: var(--text-hero);
-  font-weight: 500;
-  line-height: 1.08;
-  color: var(--color-ivory);
+  font-weight: 700;
+  line-height: 1.16;
+  max-width: 7.4em;
   margin-bottom: 16px;
-  letter-spacing: -0.01em;
 }
 
 .hero-lead {
@@ -944,8 +978,12 @@ body.loader-pending .site-header .brand-text {
 }
 
 .page-hero-title {
-  font-size: clamp(30px, 4.8vw, 68px);
-  line-height: 1.12;
+  font-family: var(--font-logo);
+  font-weight: 700;
+  font-size: clamp(26px, 4.4vw, 56px);
+  line-height: 1.2;
+  letter-spacing: 0;
+  max-width: 10.8em;
   margin-bottom: 18px;
 }
 

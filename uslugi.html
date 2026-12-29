@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Usługi, cennik i pierwsza wizyta · Yaga Studio Lubin · Anna Dziubiak</title>
-  <meta name="description" content="Poznaj 5 autorskich masaży twarzy w Lubinie: Kobido, Korugi, Zoga Face, akupunktura twarzy i masaż transbukalny. Stała cena 230 zł za 90 minut oraz wskazówki przed pierwszą wizytą.">
+  <title>Usługi, cennik i pierwsza wizyta · Yaga Studio Lubin · Anna Dziubak</title>
+  <meta name="description" content="Poznaj 4 autorskie masaże twarzy w Lubinie: Kobido, masaż transbukalny, Korugi i Zoga Face. Stała cena 230 zł za 90 minut oraz wskazówki przed pierwszą wizytą.">
   <meta property="og:title" content="Usługi i cennik · Yaga Studio Lubin">
-  <meta property="og:description" content="Autorskie masaże twarzy w Lubinie: Kobido, Korugi, Zoga Face, akupunktura, masaż transbukalny. 90 minut uważnego czasu dla Ciebie.">
+  <meta property="og:description" content="Autorskie masaże twarzy w Lubinie: Kobido, masaż transbukalny, Korugi, Zoga Face. 90 minut uważnego czasu dla Ciebie.">
   <meta property="og:image" content="assets/images/hero_forest_desktop.jpg">
   <meta property="og:type" content="website">
 
-  <!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans -->
+  <!-- Google Fonts: Cinzel Decorative + Cinzel (krój z logo), Cormorant Garamond + Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Crimson+Pro:ital,wght@1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -29,9 +29,9 @@
   <header class="site-header">
     <div class="container header-container">
       <a href="index.html" class="brand-link" aria-label="Yaga Studio — Strona główna">
-        <img src="assets/images/logo_medallion.jpg" alt="Logo Yaga Studio" class="brand-logo-img">
+        <img src="assets/images/logo_emblem.jpg" alt="Logo Yaga Studio" class="brand-logo-img">
         <div class="brand-text">
-          <span class="brand-name">YAGA STUDIO</span>
+          <span class="brand-name"><span class="brand-name-main">Yag<span class="brand-swash">a</span></span> Studio</span>
           <span class="brand-signature">Z natury do piękna</span>
         </div>
       </a>
@@ -72,8 +72,8 @@
       </div>
     </section>
 
-    <!-- LISTA PIĘCIU MASAŻY (SZCZEGÓŁOWE KARTY) -->
-    <section id="techniki" class="surface-forest-dark section-pad" aria-label="Szczegółowy opis pięciu masaży">
+    <!-- LISTA CZTERECH MASAŻY (SZCZEGÓŁOWE KARTY) -->
+    <section id="techniki" class="surface-forest-dark section-pad" aria-label="Szczegółowy opis czterech masaży">
       <div class="container">
         <div class="services-detailed-grid">
 
@@ -97,7 +97,27 @@
             </div>
           </article>
 
-          <!-- 2. KORUGI -->
+          <!-- 2. MASAŻ TRANSBUKALNY -->
+          <article class="service-detail-card" id="transbukalny">
+            <div class="service-detail-visual">
+              <img src="assets/images/treatment_transbuccal.jpg" alt="Masaż transbukalny wykonywany z wnętrza jamy ustnej" class="editorial-img" loading="lazy">
+            </div>
+            <div class="service-detail-content">
+              <span class="service-detail-badge">90 minut · 230 zł</span>
+              <h2 class="service-detail-title">Masaż transbukalny</h2>
+              <p class="service-detail-text">
+                Wewnętrzna technika manualna prowadzona w rękawiczkach jednorazowych, połączona z zewnętrzną pracą na policzkach i żuchwie. Umożliwia bezpośredni dostęp do mięśni żwaczy i tkanek głębokich, przynosząc nieporównywalną ulgę przy nawykowym zaciskaniu zębów i stresie.
+              </p>
+              <ul class="service-detail-features">
+                <li>Bezpośrednia praca z mięśniami żwaczami i policzkowymi</li>
+                <li>Odczuwalne rozluźnienie napięcia w obrębie stawów skroniowo-żuchwowych</li>
+                <li>Przywrócenie miękkości i swobody mimiki dolnej części twarzy</li>
+              </ul>
+              <a href="index.html?zabieg=transbukalny#formularz" class="btn-primary">Zapytaj o termin na Masaż transbukalny</a>
+            </div>
+          </article>
+
+          <!-- 3. KORUGI -->
           <article class="service-detail-card" id="korugi">
             <div class="service-detail-visual">
               <img src="assets/images/treatment_korugi.jpg" alt="Precyzyjna manualna praca na owalu twarzy metodą Korugi" class="editorial-img" loading="lazy">
@@ -117,7 +137,7 @@
             </div>
           </article>
 
-          <!-- 3. ZOGA FACE INTEGRATION -->
+          <!-- 4. ZOGA FACE INTEGRATION -->
           <article class="service-detail-card" id="zoga-face">
             <div class="service-detail-visual">
               <img src="assets/images/treatment_zoga.jpg" alt="Mięśniowo-powięziowa praca z tkankami twarzy Zoga Face Integration" class="editorial-img" loading="lazy">
@@ -137,45 +157,6 @@
             </div>
           </article>
 
-          <!-- 4. AKUPUNKTURA TWARZY -->
-          <article class="service-detail-card" id="akupunktura">
-            <div class="service-detail-visual">
-              <img src="assets/images/treatment_acupuncture.jpg" alt="Delikatna akupunktura twarzy z użyciem sterylnych mikroigieł" class="editorial-img" loading="lazy">
-            </div>
-            <div class="service-detail-content">
-              <span class="service-detail-badge">90 minut · 230 zł</span>
-              <h2 class="service-detail-title">Akupunktura twarzy</h2>
-              <p class="service-detail-text">
-                Subtelna metoda inspirowana Tradycyjną Medycyną Wschodu. Wykorzystuje sterylne, jednorazowe igły o grubości włosa, wprowadzane w precyzyjnie wybrane punkty akupunkturowe twarzy. Zabieg połączony jest z relaksującym masażem manualnym, sprzyjając głębokiemu wyciszeniu układu nerwowego.
-              </p>
-              <ul class="service-detail-features">
-                <li>Cienkie, jednorazowe igły sterylne zapewniające pełne bezpieczeństwo</li>
-                <li>Głębokie uspokojenie i odciążenie układu nerwowego</li>
-                <li>Naturalna aktywacja witalności i odżywienia cery</li>
-              </ul>
-              <a href="index.html?zabieg=akupunktura#formularz" class="btn-primary">Zapytaj o termin na Akupunkturę</a>
-            </div>
-          </article>
-
-          <!-- 5. MASAŻ TRANSBUKALNY -->
-          <article class="service-detail-card" id="transbukalny">
-            <div class="service-detail-visual">
-              <img src="assets/images/treatment_transbuccal.jpg" alt="Masaż transbukalny wykonywany z wnętrza jamy ustnej" class="editorial-img" loading="lazy">
-            </div>
-            <div class="service-detail-content">
-              <span class="service-detail-badge">90 minut · 230 zł</span>
-              <h2 class="service-detail-title">Masaż transbukalny</h2>
-              <p class="service-detail-text">
-                Wewnętrzna technika manualna prowadzona w rękawiczkach jednorazowych, połączona z zewnętrzną pracą na policzkach i żuchwie. Umożliwia bezpośredni dostęp do mięśni żwaczy i tkanek głębokich, przynosząc nieporównywalną ulgę przy nawykowym zaciskaniu zębów i stresie.
-              </p>
-              <ul class="service-detail-features">
-                <li>Bezpośrednia praca z mięśniami żwaczami i policzkowymi</li>
-                <li>Odczuwalne rozluźnienie napięcia w obrębie stawów skroniowo-żuchwowych</li>
-                <li>Przywrócenie miękkości i swobody mimiki dolnej części twarzy</li>
-              </ul>
-              <a href="index.html?zabieg=transbukalny#formularz" class="btn-primary">Zapytaj o termin na Masaż transbukalny</a>
-            </div>
-          </article>
 
         </div>
 
@@ -275,11 +256,11 @@
               <!-- Pytanie 1 -->
               <details class="faq-item">
                 <summary class="faq-question">
-                  <span>Czy masaż twarzy lub akupunktura są bolesne?</span>
+                  <span>Czy masaż twarzy jest bolesny?</span>
                   <span class="faq-toggle" aria-hidden="true">+</span>
                 </summary>
                 <div class="faq-answer">
-                  Masaże w Yaga Studio są odczuwalne, ale głęboko relaksujące. W bardziej intensywnych technikach (np. Korugi czy masaż transbukalny) możesz poczuć wyraźniejszy nacisk na spięte mięśnie żwacze, jednak siła pracy jest zawsze na bieżąco dostosowywana do Twojej wrażliwości. W akupunkturze stosuję ultracienkie igły jednorazowe, których aplikacja jest niemal nieodczuwalna.
+                  Masaże w Yaga Studio są odczuwalne, ale głęboko relaksujące. W bardziej intensywnych technikach (np. Korugi czy masaż transbukalny) możesz poczuć wyraźniejszy nacisk na spięte mięśnie żwacze, jednak siła pracy jest zawsze na bieżąco dostosowywana do Twojej wrażliwości.
                 </div>
               </details>
 
@@ -329,7 +310,7 @@
             </div>
 
             <div class="staging-notice" style="margin-top: 32px;">
-              <strong>Nota organizacyjna:</strong> Dokładne zasady dotyczące preferowanych form płatności oraz ewentualnych zadatków zostaną ostatecznie zweryfikowane z Anną Dziubiak przed oficjalnym uruchomieniem bezpośredniego kalendarza rezerwacji.
+              <strong>Nota organizacyjna:</strong> Dokładne zasady dotyczące preferowanych form płatności oraz ewentualnych zadatków zostaną ostatecznie zweryfikowane z Anną Dziubak przed oficjalnym uruchomieniem bezpośredniego kalendarza rezerwacji.
             </div>
           </div>
         </div>
@@ -343,9 +324,9 @@
       <div class="footer-grid">
         <div>
           <a href="index.html" class="brand-link">
-            <img src="assets/images/logo_medallion.jpg" alt="Yaga Studio" class="brand-logo-img">
+            <img src="assets/images/logo_emblem.jpg" alt="Yaga Studio" class="brand-logo-img">
             <div class="brand-text">
-              <span class="brand-name">YAGA STUDIO</span>
+              <span class="brand-name"><span class="brand-name-main">Yag<span class="brand-swash">a</span></span> Studio</span>
               <span class="brand-signature">Z natury do piękna</span>
             </div>
           </a>
@@ -374,7 +355,7 @@
       </div>
 
       <div class="footer-bottom-row">
-        <span>&copy; 2026 Yaga Studio · Anna Dziubiak. Wszelkie prawa zastrzeżone.</span>
+        <span>&copy; 2026 Yaga Studio · Anna Dziubak. Wszelkie prawa zastrzeżone.</span>
       </div>
     </div>
   </footer>
